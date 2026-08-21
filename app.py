@@ -282,7 +282,7 @@ def index_page():
         ● LIVE GITHUB REST ENGINE
       </div>
       <h1 class="text-3xl font-extrabold tracking-tight">RepoGuardian Demo Seeder</h1>
-      <p class="text-slate-400 text-sm mt-1">Generate realistic signals directly into a live GitHub repo for tool demonstrations.</p>
+      <p class="text-slate-400 text-sm mt-1">Generated realistic signals directly into a live GitHub repo for tool demonstrations.</p>
     </div>
 
     <!-- Credentials Card -->
